@@ -3,8 +3,8 @@
   "private": true,
   "description": "Pinned renderer for scripts/render_pin.mjs. The lockfile fixes every transitive version; install with npm ci --ignore-scripts.",
   "dependencies": {
-    "@stats-organization/github-readme-stats-core": "2.2.1",
-    "axios": "1.20.0",
+    "@stats-organization/github-readme-stats-core": "2.3.1",
+    "axios": "1.21.1",
     "emoji-name-map": "2.0.3",
     "github-username-regex": "1.0.0"
   }
