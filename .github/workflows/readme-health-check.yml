@@ -6,6 +6,11 @@ on:
   push:
     branches: [main]
     paths: [README.md]
+  # The merge-when-clean job merges with GITHUB_TOKEN, and GitHub starts no `push` run from that.
+  # The job sends this event after each merge, so this workflow runs on the default branch after the merge.
+  # `paths` does not apply to this event: the workflow runs after every such merge.
+  repository_dispatch:
+    types: [merge-when-clean]
   # No paths filter: this job is a required status check on main, so it must
   # produce a result on every PR or auto-merge would wait forever.
   pull_request:
